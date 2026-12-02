@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resume Quest: an interactive game version of Ismayil Mammadov's resume." />
+  <title>Ismayil Mammadov | Resume Quest</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/quest.css" />
+  <script src="js/components.js" defer></script>
+  <script src="js/quest-data.js" defer></script>
+  <script src="js/quest.js" defer></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">Resume <span>Quest</span> 🎮</h1>
+      <p class="lead">
+        My resume, but as a tiny adventure. Walk through the map, visit all six stations to
+        collect pieces of my story, level up, and unlock the finish gate.
+      </p>
+
+      <div class="quest-layout">
+        <!-- Game board -->
+        <div class="quest-board-wrap">
+          <div class="hud">
+            <span class="level-badge">LVL <strong id="level">1</strong></span>
+            <div class="xp-track"><div id="xp-bar" class="xp-bar"></div></div>
+            <span id="xp-text" class="xp-text"></span>
+          </div>
+
+          <div id="quest-board" class="quest-board" aria-label="Game map"></div>
+
+          <div class="dpad" aria-label="Movement controls">
+            <button data-move="-1,0" aria-label="Move up">▲</button>
+            <button data-move="0,-1" aria-label="Move left">◀</button>
+            <button data-move="1,0" aria-label="Move down">▼</button>
+            <button data-move="0,1" aria-label="Move right">▶</button>
+          </div>
+        </div>
+
+        <!-- Side panel -->
+        <aside class="quest-side">
+          <div id="quest-log" class="quest-log card"></div>
+
+          <div class="card">
+            <h3>🎒 Inventory</h3>
+            <ul id="quest-inventory" class="inventory"></ul>
+          </div>
+
+          <button class="btn btn-outline" data-restart>↻ Restart quest</button>
+        </aside>
+      </div>
+
+      <!-- Reading version -->
+      <details class="quest-plain card">
+        <summary>Prefer reading? Show the plain resume</summary>
+        <ul id="quest-list"></ul>
+      </details>
+    </div>
+
+    <!-- Victory screen -->
+    <div id="quest-victory" class="quest-victory" hidden>
+      <div class="victory-box">
+        <div class="victory-trophy">🏆</div>
+        <h2>Quest complete!</h2>
+        <p>You collected every piece of my resume. Thanks for playing!</p>
+        <div class="hero-buttons">
+          <a href="projects.html" class="btn btn-primary">See the projects</a>
+          <button class="btn btn-outline" data-restart>Play again</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

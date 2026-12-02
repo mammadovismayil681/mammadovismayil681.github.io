@@ -1,40 +1,57 @@
-# Ismayil Mammadov — Personal Portfolio Website
+# Ismayil Mammadov – Personal Portfolio Website
 
-Personal portfolio website built for **SITE 1101: Principles of Information Systems (Fall 2026), Project 4** at ADA University.
+Personal portfolio website built for **SITE 1101: Principles of Information Systems** (ADA University, Fall 2026), Project 4.
 
-🌐 Live site: https://mammadovismayil681.github.io
+🌐 **Live site:** https://mammadovismayil681.github.io
 
 ## Pages
-| Page | Content |
-|------|---------|
-| `index.html` | Home — profile photo and short introduction |
-| `about.html` | About — background, education, skills and an interactive gamified "Character Sheet" |
-| `projects.html` | Projects — Project 1, Project 2 (Hour of Code), Project 3 (Robotics), Project 4 (this website) |
 
-## Folder structure
+| Page | File | What's on it |
+|------|------|--------------|
+| Home | `index.html` | Profile photo, short introduction, quick facts |
+| About | `about.html` | Education, activities, skills, interests |
+| Projects | `projects.html` | Project 1, Project 2 (Hour of Code), Project 3 (Robotics), Project 4 (this website) |
+| Resume Quest | `quest.html` | Interactive, gamified resume: walk the map, visit stations, earn XP, unlock the gate |
+
+Every page shares the same navigation bar and footer (with a GitHub icon linking to this repository).
+
+## Project structure
+
 ```
-├── index.html
-├── about.html
-├── projects.html
+.
+├── index.html          # Home page
+├── about.html          # About page
+├── projects.html       # Projects page
+├── quest.html          # Gamified resume (bonus)
 ├── css/
-│   ├── style.css   # shared styles: layout, navbar, footer, cards
-│   └── game.css    # styles for the gamified About section
+│   ├── style.css       # Global styles: layout, navbar, footer, pages
+│   └── quest.css       # Styles only for the Resume Quest game
 ├── js/
-│   ├── main.js     # shared: mobile menu, active nav link, footer year
-│   └── game.js     # quest / XP logic for the About page
-├── images/         # profile photo and project screenshots
+│   ├── components.js   # Navbar + footer, inserted into every page; site settings
+│   ├── quest-data.js   # Game content: map and resume text for each station
+│   └── quest.js        # Game logic: movement, XP, levels, inventory, victory
+├── assets/
+│   └── images/         # Profile photo, project images, favicon
 └── README.md
 ```
 
 ## Technologies
-- HTML5, CSS3, vanilla JavaScript (no frameworks)
-- git & GitHub for version control
+
+- HTML5, CSS3 (Grid, Flexbox, custom properties, animations)
+- Vanilla JavaScript (no frameworks or build step)
+- Git & GitHub for version control
 - GitHub Pages for hosting
-- Developed with the help of an AI coding agent
 
 ## Run locally
-Clone the repo and open `index.html` in a browser (or use the VS Code *Live Server* extension).
 
-```bash
-git clone https://github.com/mammadovismayil681/mammadovismayil681.github.io.git
-```
+Open `index.html` in a browser, or use the **Live Server** extension in VS Code.
+
+## Resume Quest controls
+
+- **Arrow keys** or **W A S D** to move (or the on-screen buttons on mobile)
+- Visit all 6 stations to collect the pieces of my resume
+- Reach the 🏁 gate to finish the quest
+
+## Development
+
+The site was developed with the help of an AI coding assistant (Claude Code in VS Code). The full chat is exported as a markdown file and submitted together with this repository.

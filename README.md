@@ -10,7 +10,7 @@ Personal portfolio website built for **SITE 1101: Principles of Information Syst
 |------|------|--------------|
 | Home | `index.html` | Profile photo, short introduction, quick facts |
 | About | `about.html` | Education, activities, skills, interests |
-| Projects | `projects.html` | Project 1, Project 2 (Hour of Code), Project 3 (Robotics), Project 4 (this website) |
+| Projects | `projects.html` | Project 1 (SmartRetail, live at `projects/smartretail/`), Project 2 (Hour of Code), Project 3 (Robotics), Project 4 (this website) |
 | Resume Quest | `quest.html` | Interactive, gamified resume: walk the map, visit stations, earn XP, unlock the gate |
 
 Every page shares the same navigation bar and footer (with a GitHub icon linking to this repository).
@@ -32,6 +32,9 @@ Every page shares the same navigation bar and footer (with a GitHub icon linking
 │   └── quest.js        # Game logic: movement, XP, levels, inventory, victory
 ├── assets/
 │   └── images/         # Profile photo, project images, favicon
+├── projects/
+│   └── smartretail/    # Project 1: SmartRetail web app (own HTML/CSS/JS)
+│       └── design/     # Figma screens (SVG) + design-system.md
 └── README.md
 ```
 

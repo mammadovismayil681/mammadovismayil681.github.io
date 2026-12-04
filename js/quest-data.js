@@ -27,8 +27,7 @@ const QUEST_STATIONS = {
     icon: "🎓",
     title: "Education Tower",
     reward: "Scroll of Knowledge",
-    // TODO: your own text
-    text: "Studying [your major] at ADA University in Baku (2026 – present). Before that: [your high school].",
+    text: "Studying Mathematics at ADA University in Baku (2026 – present). Before that: Lutfi Zadeh Technical-Humanitarian Lyceum.",
   },
   S: {
     icon: "🛠️",
@@ -40,13 +39,13 @@ const QUEST_STATIONS = {
     icon: "📁",
     title: "Project 1 Camp",
     reward: "First Badge",
-    text: "[One or two sentences about Project 1.]",
+    text: "SmartRetail: designed a sales and inventory dashboard in Figma, then built it as a working web app.",
   },
   2: {
     icon: "👩‍🏫",
     title: "Hour of Code Village",
     reward: "Teacher's Chalk",
-    text: "With my team I ran an Hour of Code session for [community] and taught 10+ participants coding with MakeCode.",
+    text: "With my team I ran an Hour of Code session and taught 10+ participants coding with MakeCode.",
   },
   3: {
     icon: "🤖",
@@ -55,10 +54,10 @@ const QUEST_STATIONS = {
     text: "Programmed a LEGO Mindstorms EV3 robot to follow a black line, using the gyro sensor for accurate turns.",
   },
   H: {
-    icon: "⚽",
+    icon: "🎣",
     title: "Hobby Meadow",
     reward: "Free Time Potion",
-    text: "When I'm not coding: [your hobbies].",
+    text: "When I'm not coding: fishing, cooking and chess.",
   },
 };
 

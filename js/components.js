@@ -10,7 +10,7 @@ const SITE = {
   fullName: "Ismayil Mammadov",
   githubUser: "mammadovismayil681",
   repoName: "mammadovismayil681.github.io",
-  linkedin: "", // e.g. "https://www.linkedin.com/in/your-name/" – leave empty to hide the icon
+  linkedin: "https://www.linkedin.com/in/ismayil-mammadov-b39546392/", // leave empty to hide the icon
 };
 
 const GITHUB_REPO_URL = `https://github.com/${SITE.githubUser}/${SITE.repoName}`;
